@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.27.1.8
+
+- Updated HA base image from 21.1.0 to 22.0.0
+
+
 ## 0.27.1.7
 
 - Switched to cold backups so Home Assistant copies the database and attachments while Homebox is stopped. Backups now include any remaining SQLite write-ahead log to preserve recent changes.

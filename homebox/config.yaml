@@ -1,6 +1,6 @@
 ---
 name: Homebox
-version: "0.27.1.6"
+version: "0.27.1.7"
 slug: homebox
 description: Inventory management — track and manage your belongings
 url: https://github.com/Crafter-Y/homebox-addon
@@ -14,6 +14,7 @@ boot: manual
 stage: stable
 ingress: true
 ingress_port: 8099
+ingress_stream: true
 panel_icon: mdi:package-variant-closed
 panel_title: Homebox
 panel_admin: false
@@ -59,7 +60,4 @@ schema:
   thumbnail_enabled: bool?
   thumbnail_width: int(1,5000)?
   thumbnail_height: int(1,5000)?
-backup_exclude:
-  - "*.db-shm"
-  - "*.db-wal"
-backup: hot
+backup: cold

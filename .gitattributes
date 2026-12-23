@@ -2,4 +2,4 @@
 # CRLF line endings will break bash shebangs inside the container.
 * text=auto
 *.sh text eol=lf
-rootfs/etc/s6-overlay/**/* text eol=lf
+homebox/rootfs/etc/s6-overlay/**/* text eol=lf

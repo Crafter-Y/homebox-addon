@@ -111,7 +111,7 @@ These options enable OpenID Connect sign-in (for providers like Authentik or Key
 
 ## Data Storage
 
-All Homebox data (SQLite database, uploaded images and attachments) is stored in the add-on's persistent `/data` directory. This directory is included in Home Assistant backups automatically.
+All Homebox data (SQLite database, uploaded images and attachments) is stored in the add-on's persistent `/data` directory. When a Home Assistant backup includes Homebox, the Supervisor stops the add-on while it copies the data and restarts it afterward if it was running. Homebox is unavailable during the copy, which can take longer for inventories with many attachments.
 
 The database file is located at `/data/homebox.db`.
 

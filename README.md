@@ -1,5 +1,8 @@
 # Homebox Home Assistant Add-on Repository
 
+> [!NOTE]
+> [Homebox](https://github.com/hassio-addons/app-homebox) is now also available in the Home Assistant app store through Home Assistant Community Apps.
+
 [![License: CC BY 4.0][license-shield]](LICENSE.md)
 
 ## Add-ons

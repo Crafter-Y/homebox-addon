@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.27.1.7
+
+- Switched to cold backups so Home Assistant copies the database and attachments while Homebox is stopped. Backups now include any remaining SQLite write-ahead log to preserve recent changes.
+- Stream uploads through Home Assistant Ingress and NGINX without buffering the entire request first.
+- Updated NGINX to 1.30.9-r0 to restore Alpine builds and fixed the Git line-ending rule for startup scripts on Windows.
+- Added a link to the Home Assistant Community Apps version of Homebox in the README.
+
 ## 0.27.1.6
 
 - Updated HA base image from 21.0.12 to 21.1.0

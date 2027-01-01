@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.27.1.9
+
+- Updated HA base image from 22.0.0 to 22.1.0
+
+
 ## 0.27.1.8
 
 - Updated HA base image from 21.1.0 to 22.0.0
